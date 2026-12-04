@@ -1,0 +1,227 @@
+===== VIRTUAL MEMORY SIMULATOR =====
+Policy: Round Robin
+TLB size: 8
+Physical frames: 8
+Page size: 4096
+Processes: 2
+Trace file: input/random.txt
+
+[Cycle 1] PID=1 TID=1 VA=0x14000 PA=0x0 Page=20 Frame=0 Access=W TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[Cycle 2] PID=1 TID=1 VA=0x3004 PA=0x1004 Page=3 Frame=1 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[Cycle 3] PID=1 TID=1 VA=0x8 PA=0x2008 Page=0 Frame=2 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[Cycle 4] PID=1 TID=1 VA=0x1700c PA=0x300c Page=23 Frame=3 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[Cycle 5] PID=1 TID=2 VA=0x11000 PA=0x4000 Page=17 Frame=4 Access=W TLB=MISS Fault=YES CS=0 TS=1 Q=0
+[Cycle 6] PID=1 TID=2 VA=0x2004 PA=0x5004 Page=2 Frame=5 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[Cycle 7] PID=1 TID=2 VA=0x12008 PA=0x6008 Page=18 Frame=6 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[Cycle 8] PID=1 TID=2 VA=0xd00c PA=0x700c Page=13 Frame=7 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 1 Page 3 | Frame 1 | Dirty: 0
+[Cycle 9] PID=2 TID=1 VA=0x16000 PA=0x1000 Page=22 Frame=1 Access=W TLB=MISS Fault=YES CS=1 TS=1 Q=0
+[EVICTION] PID 1 Page 0 | Frame 2 | Dirty: 0
+[Cycle 10] PID=2 TID=1 VA=0x11004 PA=0x2004 Page=17 Frame=2 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 1 Page 23 | Frame 3 | Dirty: 0
+[Cycle 11] PID=2 TID=1 VA=0xd008 PA=0x3008 Page=13 Frame=3 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 1 Page 2 | Frame 5 | Dirty: 0
+[Cycle 12] PID=2 TID=1 VA=0x700c PA=0x500c Page=7 Frame=5 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 1 Page 18 | Frame 6 | Dirty: 0
+[Cycle 13] PID=2 TID=2 VA=0xb000 PA=0x6000 Page=11 Frame=6 Access=W TLB=MISS Fault=YES CS=0 TS=1 Q=0
+[Cycle 14] PID=2 TID=2 VA=0xb004 PA=0x6004 Page=11 Frame=6 Access=R TLB=HIT Fault=NO CS=0 TS=0 Q=0
+[EVICTION] PID 1 Page 13 | Frame 7 | Dirty: 0
+[Cycle 15] PID=2 TID=2 VA=0x13008 PA=0x7008 Page=19 Frame=7 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 1 Page 20 | Frame 0 | Dirty: 1
+[WRITEBACK] Modified page saved
+[Cycle 16] PID=2 TID=2 VA=0x800c PA=0xc Page=8 Frame=0 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 1 Page 17 | Frame 4 | Dirty: 1
+[WRITEBACK] Modified page saved
+[Cycle 17] PID=1 TID=1 VA=0x8010 PA=0x4010 Page=8 Frame=4 Access=W TLB=MISS Fault=YES CS=1 TS=1 Q=0
+[EVICTION] PID 2 Page 17 | Frame 2 | Dirty: 0
+[Cycle 18] PID=1 TID=1 VA=0x7014 PA=0x2014 Page=7 Frame=2 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[Cycle 19] PID=1 TID=1 VA=0x7018 PA=0x2018 Page=7 Frame=2 Access=R TLB=HIT Fault=NO CS=0 TS=0 Q=0
+[EVICTION] PID 2 Page 13 | Frame 3 | Dirty: 0
+[Cycle 20] PID=1 TID=1 VA=0x401c PA=0x301c Page=4 Frame=3 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 2 Page 22 | Frame 1 | Dirty: 1
+[WRITEBACK] Modified page saved
+[Cycle 21] PID=1 TID=2 VA=0x1010 PA=0x1010 Page=1 Frame=1 Access=W TLB=MISS Fault=YES CS=0 TS=1 Q=0
+[EVICTION] PID 2 Page 7 | Frame 5 | Dirty: 0
+[Cycle 22] PID=1 TID=2 VA=0x14 PA=0x5014 Page=0 Frame=5 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 2 Page 19 | Frame 7 | Dirty: 0
+[Cycle 23] PID=1 TID=2 VA=0x2018 PA=0x7018 Page=2 Frame=7 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 2 Page 8 | Frame 0 | Dirty: 0
+[Cycle 24] PID=1 TID=2 VA=0x601c PA=0x1c Page=6 Frame=0 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 1 Page 8 | Frame 4 | Dirty: 1
+[WRITEBACK] Modified page saved
+[Cycle 25] PID=2 TID=1 VA=0xe010 PA=0x4010 Page=14 Frame=4 Access=W TLB=MISS Fault=YES CS=1 TS=1 Q=0
+[EVICTION] PID 1 Page 7 | Frame 2 | Dirty: 0
+[Cycle 26] PID=2 TID=1 VA=0x12014 PA=0x2014 Page=18 Frame=2 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 1 Page 4 | Frame 3 | Dirty: 0
+[Cycle 27] PID=2 TID=1 VA=0x8018 PA=0x3018 Page=8 Frame=3 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 2 Page 11 | Frame 6 | Dirty: 1
+[WRITEBACK] Modified page saved
+[Cycle 28] PID=2 TID=1 VA=0x1c PA=0x601c Page=0 Frame=6 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 1 Page 0 | Frame 5 | Dirty: 0
+[Cycle 29] PID=2 TID=2 VA=0x1010 PA=0x5010 Page=1 Frame=5 Access=W TLB=MISS Fault=YES CS=0 TS=1 Q=0
+[EVICTION] PID 1 Page 1 | Frame 1 | Dirty: 1
+[WRITEBACK] Modified page saved
+[Cycle 30] PID=2 TID=2 VA=0x17014 PA=0x1014 Page=23 Frame=1 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[Cycle 31] PID=2 TID=2 VA=0xe018 PA=0x4018 Page=14 Frame=4 Access=R TLB=HIT Fault=NO CS=0 TS=0 Q=0
+[EVICTION] PID 2 Page 0 | Frame 6 | Dirty: 0
+[Cycle 32] PID=2 TID=2 VA=0x1101c PA=0x601c Page=17 Frame=6 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 1 Page 2 | Frame 7 | Dirty: 0
+[Cycle 33] PID=1 TID=1 VA=0x17020 PA=0x7020 Page=23 Frame=7 Access=W TLB=MISS Fault=YES CS=1 TS=1 Q=0
+[EVICTION] PID 1 Page 6 | Frame 0 | Dirty: 0
+[Cycle 34] PID=1 TID=1 VA=0x3024 PA=0x24 Page=3 Frame=0 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 2 Page 23 | Frame 1 | Dirty: 0
+[Cycle 35] PID=1 TID=1 VA=0x15028 PA=0x1028 Page=21 Frame=1 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[Cycle 36] PID=1 TID=1 VA=0x1702c PA=0x702c Page=23 Frame=7 Access=R TLB=HIT Fault=NO CS=0 TS=0 Q=0
+[EVICTION] PID 2 Page 18 | Frame 2 | Dirty: 0
+[Cycle 37] PID=1 TID=2 VA=0x7020 PA=0x2020 Page=7 Frame=2 Access=W TLB=MISS Fault=YES CS=0 TS=1 Q=0
+[EVICTION] PID 2 Page 8 | Frame 3 | Dirty: 0
+[Cycle 38] PID=1 TID=2 VA=0x10024 PA=0x3024 Page=16 Frame=3 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 2 Page 17 | Frame 6 | Dirty: 0
+[Cycle 39] PID=1 TID=2 VA=0x13028 PA=0x6028 Page=19 Frame=6 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 1 Page 3 | Frame 0 | Dirty: 0
+[Cycle 40] PID=1 TID=2 VA=0x2c PA=0x2c Page=0 Frame=0 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 2 Page 14 | Frame 4 | Dirty: 1
+[WRITEBACK] Modified page saved
+[Cycle 41] PID=2 TID=1 VA=0x5020 PA=0x4020 Page=5 Frame=4 Access=W TLB=MISS Fault=YES CS=1 TS=1 Q=0
+[EVICTION] PID 1 Page 21 | Frame 1 | Dirty: 0
+[Cycle 42] PID=2 TID=1 VA=0x16024 PA=0x1024 Page=22 Frame=1 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 1 Page 16 | Frame 3 | Dirty: 0
+[Cycle 43] PID=2 TID=1 VA=0xd028 PA=0x3028 Page=13 Frame=3 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 2 Page 1 | Frame 5 | Dirty: 1
+[WRITEBACK] Modified page saved
+[Cycle 44] PID=2 TID=1 VA=0xa02c PA=0x502c Page=10 Frame=5 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 1 Page 7 | Frame 2 | Dirty: 1
+[WRITEBACK] Modified page saved
+[Cycle 45] PID=2 TID=2 VA=0x3020 PA=0x2020 Page=3 Frame=2 Access=W TLB=MISS Fault=YES CS=0 TS=1 Q=0
+[EVICTION] PID 1 Page 19 | Frame 6 | Dirty: 0
+[Cycle 46] PID=2 TID=2 VA=0xc024 PA=0x6024 Page=12 Frame=6 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 1 Page 0 | Frame 0 | Dirty: 0
+[Cycle 47] PID=2 TID=2 VA=0x2028 PA=0x28 Page=2 Frame=0 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 2 Page 22 | Frame 1 | Dirty: 0
+[Cycle 48] PID=2 TID=2 VA=0x1102c PA=0x102c Page=17 Frame=1 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 2 Page 5 | Frame 4 | Dirty: 1
+[WRITEBACK] Modified page saved
+[Cycle 49] PID=1 TID=2 VA=0x11030 PA=0x4030 Page=17 Frame=4 Access=W TLB=MISS Fault=YES CS=1 TS=1 Q=0
+[EVICTION] PID 2 Page 13 | Frame 3 | Dirty: 0
+[Cycle 50] PID=1 TID=2 VA=0x6034 PA=0x3034 Page=6 Frame=3 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 1 Page 23 | Frame 7 | Dirty: 1
+[WRITEBACK] Modified page saved
+[Cycle 51] PID=1 TID=2 VA=0x16038 PA=0x7038 Page=22 Frame=7 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 2 Page 10 | Frame 5 | Dirty: 0
+[Cycle 52] PID=1 TID=2 VA=0x1403c PA=0x503c Page=20 Frame=5 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 2 Page 12 | Frame 6 | Dirty: 0
+[Cycle 53] PID=2 TID=1 VA=0x8030 PA=0x6030 Page=8 Frame=6 Access=W TLB=MISS Fault=YES CS=1 TS=1 Q=0
+[EVICTION] PID 2 Page 3 | Frame 2 | Dirty: 1
+[WRITEBACK] Modified page saved
+[Cycle 54] PID=2 TID=1 VA=0x4034 PA=0x2034 Page=4 Frame=2 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 1 Page 22 | Frame 7 | Dirty: 0
+[Cycle 55] PID=2 TID=1 VA=0x6038 PA=0x7038 Page=6 Frame=7 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 2 Page 2 | Frame 0 | Dirty: 0
+[Cycle 56] PID=2 TID=1 VA=0xa03c PA=0x3c Page=10 Frame=0 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 2 Page 17 | Frame 1 | Dirty: 0
+[Cycle 57] PID=2 TID=2 VA=0x9030 PA=0x1030 Page=9 Frame=1 Access=W TLB=MISS Fault=YES CS=0 TS=1 Q=0
+[EVICTION] PID 1 Page 17 | Frame 4 | Dirty: 1
+[WRITEBACK] Modified page saved
+[Cycle 58] PID=2 TID=2 VA=0x14034 PA=0x4034 Page=20 Frame=4 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 2 Page 4 | Frame 2 | Dirty: 0
+[Cycle 59] PID=2 TID=2 VA=0x13038 PA=0x2038 Page=19 Frame=2 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 1 Page 6 | Frame 3 | Dirty: 0
+[Cycle 60] PID=2 TID=2 VA=0xb03c PA=0x303c Page=11 Frame=3 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 2 Page 20 | Frame 4 | Dirty: 0
+[Cycle 61] PID=2 TID=1 VA=0x3040 PA=0x4040 Page=3 Frame=4 Access=W TLB=MISS Fault=YES CS=0 TS=1 Q=0
+[EVICTION] PID 1 Page 20 | Frame 5 | Dirty: 0
+[Cycle 62] PID=2 TID=1 VA=0x2044 PA=0x5044 Page=2 Frame=5 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 2 Page 6 | Frame 7 | Dirty: 0
+[Cycle 63] PID=2 TID=1 VA=0xc048 PA=0x7048 Page=12 Frame=7 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[Cycle 64] PID=2 TID=1 VA=0x304c PA=0x404c Page=3 Frame=4 Access=R TLB=HIT Fault=NO CS=0 TS=0 Q=0
+[EVICTION] PID 2 Page 10 | Frame 0 | Dirty: 0
+[Cycle 65] PID=2 TID=2 VA=0x12040 PA=0x40 Page=18 Frame=0 Access=W TLB=MISS Fault=YES CS=0 TS=1 Q=0
+[EVICTION] PID 2 Page 19 | Frame 2 | Dirty: 0
+[Cycle 66] PID=2 TID=2 VA=0x6044 PA=0x2044 Page=6 Frame=2 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 2 Page 11 | Frame 3 | Dirty: 0
+[Cycle 67] PID=2 TID=2 VA=0x16048 PA=0x3048 Page=22 Frame=3 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[Cycle 68] PID=2 TID=2 VA=0x204c PA=0x504c Page=2 Frame=5 Access=R TLB=HIT Fault=NO CS=0 TS=0 Q=0
+[EVICTION] PID 2 Page 8 | Frame 6 | Dirty: 1
+[WRITEBACK] Modified page saved
+[Cycle 69] PID=2 TID=2 VA=0x1050 PA=0x6050 Page=1 Frame=6 Access=W TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 2 Page 2 | Frame 5 | Dirty: 0
+[Cycle 70] PID=2 TID=2 VA=0x15054 PA=0x5054 Page=21 Frame=5 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 2 Page 9 | Frame 1 | Dirty: 1
+[WRITEBACK] Modified page saved
+[Cycle 71] PID=2 TID=2 VA=0x7058 PA=0x1058 Page=7 Frame=1 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[EVICTION] PID 2 Page 12 | Frame 7 | Dirty: 0
+[Cycle 72] PID=2 TID=2 VA=0x905c PA=0x705c Page=9 Frame=7 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+
+===== PERFORMANCE SUMMARY =====
+Scheduling policy: Round Robin
+Total memory accesses: 72
+TLB hits: 6
+TLB misses: 66
+TLB hit rate: 8.33%
+Page faults: 66
+Page fault rate: 91.67%
+Page replacements: 58
+Dirty page writebacks: 15
+Context switches: 7
+Thread switches: 16
+
+===== THREAD PERFORMANCE =====
+PID: 1 | TID: 1 | CPU cycles: 12 | Response: 0 | Waiting: 24 | Turnaround: 36
+PID: 1 | TID: 2 | CPU cycles: 16 | Response: 4 | Waiting: 36 | Turnaround: 52
+PID: 2 | TID: 1 | CPU cycles: 20 | Response: 8 | Waiting: 44 | Turnaround: 64
+PID: 2 | TID: 2 | CPU cycles: 24 | Response: 12 | Waiting: 48 | Turnaround: 72
+Average waiting time: 38.00
+Average response time: 6.00
+
+===== CPU STATISTICS =====
+CPU cycles executed: 72
+Context switches: 7
+Thread switches: 16
+
+===== TLB STATISTICS =====
+TLB capacity: 8
+TLB entries: 8
+TLB hits: 6
+TLB misses: 66
+TLB hit rate: 8.33%
+
+===== TLB CONTENTS =====
+PID: 2 | Page: 3 | Frame: 4 | Last used: 123
+PID: 2 | Page: 18 | Frame: 0 | Last used: 125
+PID: 2 | Page: 6 | Frame: 2 | Last used: 127
+PID: 2 | Page: 22 | Frame: 3 | Last used: 129
+PID: 2 | Page: 1 | Frame: 6 | Last used: 132
+PID: 2 | Page: 21 | Frame: 5 | Last used: 134
+PID: 2 | Page: 7 | Frame: 1 | Last used: 136
+PID: 2 | Page: 9 | Frame: 7 | Last used: 138
+
+===== TWO-LEVEL PAGE TABLE =====
+PID: 2 | Page: 1 | Outer: 0 | Inner: 1 | Frame: 6
+PID: 2 | Page: 3 | Outer: 0 | Inner: 3 | Frame: 4
+PID: 2 | Page: 6 | Outer: 0 | Inner: 6 | Frame: 2
+PID: 2 | Page: 7 | Outer: 0 | Inner: 7 | Frame: 1
+PID: 2 | Page: 9 | Outer: 0 | Inner: 9 | Frame: 7
+PID: 2 | Page: 18 | Outer: 0 | Inner: 18 | Frame: 0
+PID: 2 | Page: 21 | Outer: 0 | Inner: 21 | Frame: 5
+PID: 2 | Page: 22 | Outer: 0 | Inner: 22 | Frame: 3
+Loaded pages: 8
+Physical frames: 8
+
+===== CLOCK STATISTICS =====
+Physical frames: 8
+Page replacements: 58
+Dirty page writebacks: 15
+Clock hand: 0
+
+===== FRAME CONTENTS =====
+Frame 0 | PID: 2 | Page: 18 | R: 0 | M: 1
+Frame 1 | PID: 2 | Page: 7 | R: 1 | M: 0
+Frame 2 | PID: 2 | Page: 6 | R: 1 | M: 0
+Frame 3 | PID: 2 | Page: 22 | R: 1 | M: 0
+Frame 4 | PID: 2 | Page: 3 | R: 0 | M: 1
+Frame 5 | PID: 2 | Page: 21 | R: 1 | M: 0
+Frame 6 | PID: 2 | Page: 1 | R: 0 | M: 1
+Frame 7 | PID: 2 | Page: 9 | R: 1 | M: 0
+
+Timeline saved to: output/experiments/RR_random_TLB8_timeline.csv
+Simulation completed successfully

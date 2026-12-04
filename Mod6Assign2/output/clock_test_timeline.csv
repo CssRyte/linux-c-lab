@@ -1,0 +1,5 @@
+cycle,pid,thread,address,page,frame,access,tlb_hit,page_fault,context_switch,thread_switch,queue_level,writeback
+1,1,1,0,0,0,W,0,1,0,0,0,0
+2,1,1,4096,1,1,R,0,1,0,0,0,0
+3,1,1,8192,2,2,R,0,1,0,0,0,0
+4,1,1,12288,3,1,R,0,1,0,0,0,0

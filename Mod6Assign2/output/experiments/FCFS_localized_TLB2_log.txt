@@ -1,0 +1,146 @@
+===== VIRTUAL MEMORY SIMULATOR =====
+Policy: FCFS
+TLB size: 2
+Physical frames: 8
+Page size: 4096
+Processes: 2
+Trace file: input/localized.txt
+
+[Cycle 1] PID=1 TID=1 VA=0x0 PA=0x0 Page=0 Frame=0 Access=W TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[Cycle 2] PID=1 TID=1 VA=0x1004 PA=0x1004 Page=1 Frame=1 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[Cycle 3] PID=1 TID=1 VA=0x2008 PA=0x2008 Page=2 Frame=2 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[Cycle 4] PID=1 TID=1 VA=0xc PA=0xc Page=0 Frame=0 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 5] PID=1 TID=1 VA=0x1010 PA=0x1010 Page=1 Frame=1 Access=W TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 6] PID=1 TID=1 VA=0x2014 PA=0x2014 Page=2 Frame=2 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 7] PID=1 TID=1 VA=0x18 PA=0x18 Page=0 Frame=0 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 8] PID=1 TID=1 VA=0x101c PA=0x101c Page=1 Frame=1 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 9] PID=1 TID=1 VA=0x2020 PA=0x2020 Page=2 Frame=2 Access=W TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 10] PID=1 TID=1 VA=0x24 PA=0x24 Page=0 Frame=0 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 11] PID=1 TID=1 VA=0x1028 PA=0x1028 Page=1 Frame=1 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 12] PID=1 TID=1 VA=0x202c PA=0x202c Page=2 Frame=2 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 13] PID=1 TID=2 VA=0x0 PA=0x0 Page=0 Frame=0 Access=W TLB=MISS Fault=NO CS=0 TS=1 Q=0
+[Cycle 14] PID=1 TID=2 VA=0x1004 PA=0x1004 Page=1 Frame=1 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 15] PID=1 TID=2 VA=0x2008 PA=0x2008 Page=2 Frame=2 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 16] PID=1 TID=2 VA=0xc PA=0xc Page=0 Frame=0 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 17] PID=1 TID=2 VA=0x1010 PA=0x1010 Page=1 Frame=1 Access=W TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 18] PID=1 TID=2 VA=0x2014 PA=0x2014 Page=2 Frame=2 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 19] PID=1 TID=2 VA=0x18 PA=0x18 Page=0 Frame=0 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 20] PID=1 TID=2 VA=0x101c PA=0x101c Page=1 Frame=1 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 21] PID=1 TID=2 VA=0x2020 PA=0x2020 Page=2 Frame=2 Access=W TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 22] PID=1 TID=2 VA=0x24 PA=0x24 Page=0 Frame=0 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 23] PID=1 TID=2 VA=0x1028 PA=0x1028 Page=1 Frame=1 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 24] PID=1 TID=2 VA=0x202c PA=0x202c Page=2 Frame=2 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 25] PID=1 TID=2 VA=0x30 PA=0x30 Page=0 Frame=0 Access=W TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 26] PID=1 TID=2 VA=0x1034 PA=0x1034 Page=1 Frame=1 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 27] PID=1 TID=2 VA=0x2038 PA=0x2038 Page=2 Frame=2 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 28] PID=1 TID=2 VA=0x3c PA=0x3c Page=0 Frame=0 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 29] PID=2 TID=1 VA=0x0 PA=0x3000 Page=0 Frame=3 Access=W TLB=MISS Fault=YES CS=1 TS=1 Q=0
+[Cycle 30] PID=2 TID=1 VA=0x1004 PA=0x4004 Page=1 Frame=4 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[Cycle 31] PID=2 TID=1 VA=0x2008 PA=0x5008 Page=2 Frame=5 Access=R TLB=MISS Fault=YES CS=0 TS=0 Q=0
+[Cycle 32] PID=2 TID=1 VA=0xc PA=0x300c Page=0 Frame=3 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 33] PID=2 TID=1 VA=0x1010 PA=0x4010 Page=1 Frame=4 Access=W TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 34] PID=2 TID=1 VA=0x2014 PA=0x5014 Page=2 Frame=5 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 35] PID=2 TID=1 VA=0x18 PA=0x3018 Page=0 Frame=3 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 36] PID=2 TID=1 VA=0x101c PA=0x401c Page=1 Frame=4 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 37] PID=2 TID=1 VA=0x2020 PA=0x5020 Page=2 Frame=5 Access=W TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 38] PID=2 TID=1 VA=0x24 PA=0x3024 Page=0 Frame=3 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 39] PID=2 TID=1 VA=0x1028 PA=0x4028 Page=1 Frame=4 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 40] PID=2 TID=1 VA=0x202c PA=0x502c Page=2 Frame=5 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 41] PID=2 TID=1 VA=0x30 PA=0x3030 Page=0 Frame=3 Access=W TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 42] PID=2 TID=1 VA=0x1034 PA=0x4034 Page=1 Frame=4 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 43] PID=2 TID=1 VA=0x2038 PA=0x5038 Page=2 Frame=5 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 44] PID=2 TID=1 VA=0x3c PA=0x303c Page=0 Frame=3 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 45] PID=2 TID=1 VA=0x1040 PA=0x4040 Page=1 Frame=4 Access=W TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 46] PID=2 TID=1 VA=0x2044 PA=0x5044 Page=2 Frame=5 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 47] PID=2 TID=1 VA=0x48 PA=0x3048 Page=0 Frame=3 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 48] PID=2 TID=1 VA=0x104c PA=0x404c Page=1 Frame=4 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 49] PID=2 TID=2 VA=0x0 PA=0x3000 Page=0 Frame=3 Access=W TLB=HIT Fault=NO CS=0 TS=1 Q=0
+[Cycle 50] PID=2 TID=2 VA=0x1004 PA=0x4004 Page=1 Frame=4 Access=R TLB=HIT Fault=NO CS=0 TS=0 Q=0
+[Cycle 51] PID=2 TID=2 VA=0x2008 PA=0x5008 Page=2 Frame=5 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 52] PID=2 TID=2 VA=0xc PA=0x300c Page=0 Frame=3 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 53] PID=2 TID=2 VA=0x1010 PA=0x4010 Page=1 Frame=4 Access=W TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 54] PID=2 TID=2 VA=0x2014 PA=0x5014 Page=2 Frame=5 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 55] PID=2 TID=2 VA=0x18 PA=0x3018 Page=0 Frame=3 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 56] PID=2 TID=2 VA=0x101c PA=0x401c Page=1 Frame=4 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 57] PID=2 TID=2 VA=0x2020 PA=0x5020 Page=2 Frame=5 Access=W TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 58] PID=2 TID=2 VA=0x24 PA=0x3024 Page=0 Frame=3 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 59] PID=2 TID=2 VA=0x1028 PA=0x4028 Page=1 Frame=4 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 60] PID=2 TID=2 VA=0x202c PA=0x502c Page=2 Frame=5 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 61] PID=2 TID=2 VA=0x30 PA=0x3030 Page=0 Frame=3 Access=W TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 62] PID=2 TID=2 VA=0x1034 PA=0x4034 Page=1 Frame=4 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 63] PID=2 TID=2 VA=0x2038 PA=0x5038 Page=2 Frame=5 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 64] PID=2 TID=2 VA=0x3c PA=0x303c Page=0 Frame=3 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 65] PID=2 TID=2 VA=0x1040 PA=0x4040 Page=1 Frame=4 Access=W TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 66] PID=2 TID=2 VA=0x2044 PA=0x5044 Page=2 Frame=5 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 67] PID=2 TID=2 VA=0x48 PA=0x3048 Page=0 Frame=3 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 68] PID=2 TID=2 VA=0x104c PA=0x404c Page=1 Frame=4 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 69] PID=2 TID=2 VA=0x2050 PA=0x5050 Page=2 Frame=5 Access=W TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 70] PID=2 TID=2 VA=0x54 PA=0x3054 Page=0 Frame=3 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 71] PID=2 TID=2 VA=0x1058 PA=0x4058 Page=1 Frame=4 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+[Cycle 72] PID=2 TID=2 VA=0x205c PA=0x505c Page=2 Frame=5 Access=R TLB=MISS Fault=NO CS=0 TS=0 Q=0
+
+===== PERFORMANCE SUMMARY =====
+Scheduling policy: FCFS
+Total memory accesses: 72
+TLB hits: 2
+TLB misses: 70
+TLB hit rate: 2.78%
+Page faults: 6
+Page fault rate: 8.33%
+Page replacements: 0
+Dirty page writebacks: 0
+Context switches: 1
+Thread switches: 3
+
+===== THREAD PERFORMANCE =====
+PID: 1 | TID: 1 | CPU cycles: 12 | Response: 0 | Waiting: 0 | Turnaround: 12
+PID: 1 | TID: 2 | CPU cycles: 16 | Response: 12 | Waiting: 12 | Turnaround: 28
+PID: 2 | TID: 1 | CPU cycles: 20 | Response: 28 | Waiting: 28 | Turnaround: 48
+PID: 2 | TID: 2 | CPU cycles: 24 | Response: 48 | Waiting: 48 | Turnaround: 72
+Average waiting time: 22.00
+Average response time: 22.00
+
+===== CPU STATISTICS =====
+CPU cycles executed: 72
+Context switches: 1
+Thread switches: 3
+
+===== TLB STATISTICS =====
+TLB capacity: 2
+TLB entries: 2
+TLB hits: 2
+TLB misses: 70
+TLB hit rate: 2.78%
+
+===== TLB CONTENTS =====
+PID: 2 | Page: 1 | Frame: 4 | Last used: 140
+PID: 2 | Page: 2 | Frame: 5 | Last used: 142
+
+===== TWO-LEVEL PAGE TABLE =====
+PID: 1 | Page: 0 | Outer: 0 | Inner: 0 | Frame: 0
+PID: 1 | Page: 1 | Outer: 0 | Inner: 1 | Frame: 1
+PID: 1 | Page: 2 | Outer: 0 | Inner: 2 | Frame: 2
+PID: 2 | Page: 0 | Outer: 0 | Inner: 0 | Frame: 3
+PID: 2 | Page: 1 | Outer: 0 | Inner: 1 | Frame: 4
+PID: 2 | Page: 2 | Outer: 0 | Inner: 2 | Frame: 5
+Loaded pages: 6
+Physical frames: 8
+
+===== CLOCK STATISTICS =====
+Physical frames: 8
+Page replacements: 0
+Dirty page writebacks: 0
+Clock hand: 6
+
+===== FRAME CONTENTS =====
+Frame 0 | PID: 1 | Page: 0 | R: 1 | M: 1
+Frame 1 | PID: 1 | Page: 1 | R: 1 | M: 1
+Frame 2 | PID: 1 | Page: 2 | R: 1 | M: 1
+Frame 3 | PID: 2 | Page: 0 | R: 1 | M: 1
+Frame 4 | PID: 2 | Page: 1 | R: 1 | M: 1
+Frame 5 | PID: 2 | Page: 2 | R: 1 | M: 1
+Frame 6 | EMPTY
+Frame 7 | EMPTY
+
+Timeline saved to: output/experiments/FCFS_localized_TLB2_timeline.csv
+Simulation completed successfully
